@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788533286058",
+    "project_id": "jersey-house-999c2",
+    "storage_bucket": "jersey-house-999c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788533286058:android:316790ec7441e6dfdd6cd3",
+        "android_client_info": {
+          "package_name": "com.example.jersey_house"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjohL_1azKmLye0SMp6PYuO20c41gsZhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
